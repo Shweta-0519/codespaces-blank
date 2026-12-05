@@ -1,0 +1,18 @@
+### PM Functional Validation 
+
+TEST: DVFS
+STATUS: PASS
+
+TEST: ITD
+STATUS: FAIL 
+ERROR: Timeout waiting for expected completion 
+
+TEST: PkgC
+STATUS: PASS 
+
+TEST: PMAX
+STATUS: FAIL 
+ERROR: Expected status did't match observed status 
+
+TEST: THERMAL
+STATUS: PASS
