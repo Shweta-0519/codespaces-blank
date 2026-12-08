@@ -3,7 +3,7 @@
 TEST: DVFS
 STATUS: PASS
 
-TEST: ITD
+TEST: RAPL
 STATUS: FAIL 
 ERROR: Timeout waiting for expected completion 
 
@@ -14,5 +14,9 @@ TEST: PMAX
 STATUS: FAIL 
 ERROR: Expected status did't match observed status 
 
-TEST: THERMAL
+TEST: THERMAL Throttling
 STATUS: PASS
+
+TEST: ITD
+STATUS: PASS
+ERROR: Data mismatch
